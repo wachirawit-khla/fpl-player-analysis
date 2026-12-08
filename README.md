@@ -24,7 +24,7 @@ python -m pip install requests pandas numpy jupyter
 
 ## Run
 
-Open `fpl.ipynb` in Jupyter and run the cells from top to bottom. The notebook fetches current API data, so results depend on the latest available gameweek and API responses. The player-history loop makes one request per active player and includes a short delay between requests.
+Open `fpl_analysis.ipynb` in Jupyter and run the cells from top to bottom. The notebook fetches current API data, so results depend on the latest available gameweek and API responses. The player-history loop makes one request per active player and includes a short delay between requests.
 
 ## Output
 
@@ -33,3 +33,4 @@ The notebook displays player tables in the notebook. A CSV export line is includ
 ## Notes
 
 The expected-points calculation is a personal estimate based on the scoring logic in the notebook, not an official FPL projection. Review the thresholds and scoring assumptions before using the rankings.
+
